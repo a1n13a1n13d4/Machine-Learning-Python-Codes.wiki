@@ -142,7 +142,7 @@ Please follow coding standards and include documentation for your contributions.
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/a1n13a1n13d4/Face-Recognition-Project/blob/main/LICENSE) file for more details.
 
 ## Contact
 
