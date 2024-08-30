@@ -2,7 +2,7 @@
 
 ## Overview
 
-Welcome to the Face Recognition Projects Wiki. This repository contains two distinct face recognition implementations developed during an internship at Diffuse AI:
+Welcome to the Face Recognition Projects Wiki. This repository contains two distinct face recognition implementations:
 
 1. **Face Recognition from Uploaded Video**: Detects and recognizes faces from video files.
 2. **Live Face Recognition via Webcam**: Performs real-time face recognition using a webcam.
