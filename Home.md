@@ -301,8 +301,6 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 For inquiries or suggestions, feel free to reach out:
 
 **Anand Sundaramoorthy**  
-**Email:** [sanand03072005@gmail.com](mailto:sanand03072005@gmail.com?subject=Enquiry
-
-%20About%20Machine%20Learning%20Python%20Codes&body=Hi%20Anand,%0A%0AI'm%20interested%20in%20learning%20more%20about%20the%20Machine%20Learning%20Python%20codes%20you%20developed.%20I%20have%20some%20questions%20and%20would%20like%20to%20discuss%20potential%20collaborations.%0A%0AThank%20you!%0A%0ABest%20regards,%0A[Your%20Name])
+**Email:** [sanand03072005@gmail.com](mailto:sanand03072005@gmail.com?subject=Enquiry%20About%20Machine%20Learning%20Python%20Codes&body=Hi%20Anand,%0A%0AI'm%20interested%20in%20learning%20more%20about%20the%20Machine%20Learning%20Python%20codes%20you%20developed.%20I%20have%20some%20questions%20and%20would%20like%20to%20discuss%20potential%20collaborations.%0A%0AThank%20you!%0A%0ABest%20regards,%0A[Your%20Name])
 
 **LinkedIn:** [Anand Sundaramoorthy](https://www.linkedin.com/in/anands37/)
