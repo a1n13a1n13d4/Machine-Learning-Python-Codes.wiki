@@ -294,7 +294,7 @@ Thank you for your interest in contributing!
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/a1n13a1n13d4/Machine-Learning-Python-Codes/blob/main/LICENSE) file for more details.
 
 ## Contact
 
